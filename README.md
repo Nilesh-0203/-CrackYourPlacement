@@ -51,6 +51,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0628-maximum-product-of-three-numbers) |
 | [0650-2-keys-keyboard](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0788-rotated-digits) |
 | [0830-largest-triangle-area](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0830-largest-triangle-area) |
 | [0840-magic-squares-in-grid](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0840-magic-squares-in-grid) |
@@ -406,6 +407,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0572-subtree-of-another-tree](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0733-flood-fill) |
 | [0766-flatten-a-multilevel-doubly-linked-list](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0766-flatten-a-multilevel-doubly-linked-list) |
@@ -662,6 +664,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0733-flood-fill) |
 | [0794-swim-in-rising-water](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0794-swim-in-rising-water) |
@@ -1212,6 +1215,7 @@
 | [0190-reverse-bits](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0190-reverse-bits) |
 | [0338-counting-bits](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0338-counting-bits) |
 | [0526-beautiful-arrangement](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0526-beautiful-arrangement) |
+| [0672-bulb-switcher-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0672-bulb-switcher-ii) |
 | [0934-bitwise-ors-of-subarrays](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/0934-bitwise-ors-of-subarrays) |
 | [1022-unique-paths-iii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/1022-unique-paths-iii) |
 | [1386-cinema-seat-allocation](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/1386-cinema-seat-allocation) |
