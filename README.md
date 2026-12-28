@@ -961,6 +961,7 @@
 | [3904-smallest-stable-index-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String Matching
 |  |
 | ------- |
@@ -1412,6 +1413,7 @@
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nilesh-0203/-CrackYourPlacement/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Doubly-Linked List
 |  |
 | ------- |
